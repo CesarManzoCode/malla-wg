@@ -9,6 +9,14 @@ Su corrección se demuestra con mediciones externas y reproducibles:
 
 El diseño y las decisiones están en [`vault/CONTRACT.md`](vault/CONTRACT.md), y las fuentes en [`vault/RESEARCH.md`](vault/RESEARCH.md). Lo que el proyecto no demuestra está en [`LIMITATIONS.md`](LIMITATIONS.md).
 
+<p align="center"><img src=".github/media/malla-wg-nat.webp" alt="Dos pares detrás de NATs, teoría de RFC 4787 para el grupo pair: directo o relay por par de tipos de NAT, con las celdas donde el simulador o un NAT real de Linux no coincidió marcadas como hallazgo." width="80%"></p>
+
+<sub>La matriz de NAT, de <code>matrix/theory.json</code> y <code>matrix/findings.json</code> · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/malla-wg">portafolio</a>.</sub>
+
+<p align="center"><img src=".github/media/malla-wg-flujo.webp" alt="De la coordinación al túnel: claves y mapa de pares, ping de disco, camino directo por hole punching o relay HTTPS, y WireGuard con criptografía propia." width="100%"></p>
+
+<sub>De la coordinación al túnel, como lo documenta este repositorio · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/malla-wg">portafolio</a>.</sub>
+
 ## Estado por fase
 
 | Fase | Contenido | Estado |
